@@ -14,6 +14,7 @@ Soy **Roger Arana / Roger F5**, ingeniero en Sistemas de Guatemala. Trabajo en s
 <a href="https://rogerf5-security.github.io/whoami/"><img src="https://img.shields.io/badge/PORTFOLIO-C6F66B?style=for-the-badge&logo=github&logoColor=080D12" alt="Portfolio y trayectoria" /></a>
 <a href="https://www.linkedin.com/in/rogerf5/"><img src="https://img.shields.io/badge/LINKEDIN-17232D?style=for-the-badge&logoColor=EFF5EC" alt="LinkedIn" /></a>
 <a href="https://www.credly.com/users/roger-arana"><img src="https://img.shields.io/badge/CREDENCIALES-17232D?style=for-the-badge&logo=credly&logoColor=C6F66B" alt="Credenciales en Credly" /></a>
+<a href="https://www.bestpractices.dev/projects/17205"><img src="https://img.shields.io/badge/OPENSSF-passing-17232D?style=for-the-badge&logo=linuxfoundation&logoColor=C6F66B" alt="OpenSSF Best Practices passing — Scan Titan" /></a>
 </p>
 
 [Evidencia](#01--contribuciones-verificables) · [Proyectos](#02--proyectos-seleccionados) · [Especialidades](#03--del-hallazgo-al-reporte) · [Laboratorio](#04--hardware-en-la-mesa) · [Comunidad](#05--compartir-lo-aprendido)
