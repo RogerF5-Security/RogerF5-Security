@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="assets/roger-f5-logo.jpg"><img src="assets/hero.svg?v=brand" width="100%" alt="Roger F5 — Roger Arana. Seguridad ofensiva, desarrollo de herramientas y hardware hacking." /></a>
+<a href="assets/roger-f5-logo.jpg"><img src="assets/hero.svg?v=live" width="100%" alt="Roger F5 — Roger Arana. Seguridad ofensiva, desarrollo de herramientas y hardware hacking." /></a>
 
-<br />
+<img src="assets/terminal.svg" width="100%" alt="Terminal rf5@lab: whoami, Scan Titan, catálogo de Flipper y lema" />
 
 **Red Team · AppSec · Security Automation · Hardware Hacking**
 
@@ -17,23 +17,37 @@ Soy **Roger Arana / Roger F5**, ingeniero en Sistemas de Guatemala. Trabajo en s
 <a href="https://www.bestpractices.dev/projects/17205"><img src="https://img.shields.io/badge/OPENSSF-passing-17232D?style=for-the-badge&logo=linuxfoundation&logoColor=C6F66B" alt="OpenSSF Best Practices passing — Scan Titan" /></a>
 </p>
 
-[Evidencia](#01--contribuciones-verificables) · [Proyectos](#02--proyectos-seleccionados) · [Especialidades](#03--del-hallazgo-al-reporte) · [Laboratorio](#04--hardware-en-la-mesa) · [Comunidad](#05--compartir-lo-aprendido)
+[Telemetría](#0x00--telemetría) · [Evidencia](#0x01--contribuciones-verificables) · [Proyectos](#0x02--proyectos-seleccionados) · [Especialidades](#0x03--del-hallazgo-al-reporte) · [Laboratorio](#0x04--hardware-en-la-mesa) · [Comunidad](#0x05--compartir-lo-aprendido)
 
 </div>
 
 <br />
 
-## 01 / CONTRIBUCIONES VERIFICABLES
+## 0x00 // TELEMETRÍA
+
+<div align="center">
+
+<img src="assets/telemetry.svg" width="100%" alt="Telemetría pública de GitHub: repositorios, contribuciones, PRs integrados y lenguajes" />
+
+<img src="assets/signal.svg" width="100%" alt="Actividad de las últimas 52 semanas" />
+
+<sub>Generado a diario por un workflow propio (<code>.github/scripts/build_stats.py</code>) con datos públicos de la API de GitHub. Sin servicios de terceros.</sub>
+
+</div>
+
+<br />
+
+## 0x01 // CONTRIBUCIONES VERIFICABLES
 
 | Aporte | Evidencia pública |
 | :--- | :--- |
 | **GitHub Advisory Database · Analyst** | Crédito como **Analyst** en [CVE-2026-54279 / GHSA-2fqr-mr3j-6wp8](https://github.com/advisories/GHSA-2fqr-mr3j-6wp8). Mi [PR #10858](https://github.com/github/advisory-database/pull/10858), integrado, añadió la referencia al parche de aiohttp. |
-| **Flipper Zero · Aplicaciones aceptadas** | Tres aportes integrados en el catálogo de Flipper Devices: [NFC QR Presenter #1107](https://github.com/flipperdevices/flipper-application-catalog/pull/1107), [WikiFlip #1086](https://github.com/flipperdevices/flipper-application-catalog/pull/1086) y [Mayan Decoder #1087](https://github.com/flipperdevices/flipper-application-catalog/pull/1087). |
+| **Flipper Zero · Aplicaciones aceptadas** | Cuatro aplicaciones integradas en el catálogo de Flipper Devices: [NFC QR Presenter #1107](https://github.com/flipperdevices/flipper-application-catalog/pull/1107), [WikiFlip #1086](https://github.com/flipperdevices/flipper-application-catalog/pull/1086), [Mayan Decoder #1087](https://github.com/flipperdevices/flipper-application-catalog/pull/1087) y [USB PurpleCheck #1393](https://github.com/flipperdevices/flipper-application-catalog/pull/1393). La actualización [WikiFlip v1.4 #1445](https://github.com/flipperdevices/flipper-application-catalog/pull/1445) está en revisión. |
 | **RF5 RECON · Extensión publicada** | Disponible en [Chrome Web Store](https://chromewebstore.google.com/detail/ojibelahcinfehgdahcmamkinjjaabgd) y [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rf5-recon/). |
 
 <br />
 
-## 02 / PROYECTOS SELECCIONADOS
+## 0x02 // PROYECTOS SELECCIONADOS
 
 **Web y APIs → Scan Titan / RF5 RECON** · **Wireless → BLE Scout** · **Flipper Zero → NFC QR Presenter / Asset Maker**
 
@@ -122,7 +136,7 @@ Utilidad autónoma para Flipper Zero con perfiles de almacenamiento y teclado HI
 
 [Repositorio](https://github.com/RogerF5-Security/USB-PurpleCheck) · [Build oficial](https://github.com/RogerF5-Security/USB-PurpleCheck/actions) · [Estado de validación](https://github.com/RogerF5-Security/USB-PurpleCheck/blob/main/docs/VALIDATION.md)
 
-<sub>[En revisión para el catálogo de Flipper](https://github.com/flipperdevices/flipper-application-catalog/pull/1393). La aceptación y las pruebas físicas restantes siguen pendientes.</sub>
+<sub>[Aceptado en el catálogo de Flipper](https://github.com/flipperdevices/flipper-application-catalog/pull/1393). Las pruebas físicas restantes siguen pendientes.</sub>
 
 </td>
 </tr>
@@ -134,7 +148,7 @@ Utilidad autónoma para Flipper Zero con perfiles de almacenamiento y teclado HI
 
 <br />
 
-## 03 / DEL HALLAZGO AL REPORTE
+## 0x03 // DEL HALLAZGO AL REPORTE
 
 **Reconocimiento → Validación → Evidencia → Remediación**
 
@@ -153,7 +167,7 @@ Utilidad autónoma para Flipper Zero con perfiles de almacenamiento y teclado HI
 
 <br />
 
-## 04 / HARDWARE EN LA MESA
+## 0x04 // HARDWARE EN LA MESA
 
 Del firmware a la pieza física. En [Doggie House](https://github.com/RogerF5-Security/Case-Evil_Doggie), desarrollado en el taller de **Kraken Tres D**, comparto una carcasa impresa en 3D para EvilDoggie con archivos STL, documentación de montaje y [visor 3D](https://rogerf5-security.github.io/Case-Evil_Doggie/).
 
@@ -178,7 +192,7 @@ Del firmware a la pieza física. En [Doggie House](https://github.com/RogerF5-Se
 
 <br />
 
-## 05 / COMPARTIR LO APRENDIDO
+## 0x05 // COMPARTIR LO APRENDIDO
 
 Comparto herramientas, demostraciones y material práctico de seguridad ofensiva y hardware hacking.
 

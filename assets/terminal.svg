@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">rf5@lab — terminal</title>
+  <desc id="description">Terminal animada que alterna cuatro comandos: whoami (roger_f5, offensive security engineer), Scan Titan (reconocimiento, validación, evidencia y reporte), Flipper (4 apps en el catálogo oficial) y el lema: break assumptions, build tools, validate everything.</desc>
+  <style>
+    .slot { opacity: 0; animation: slot 20s steps(1, end) infinite; }
+    .s2 { animation-delay: 5s; } .s3 { animation-delay: 10s; } .s4 { animation-delay: 15s; }
+    .cmd { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: typecmd 20s steps(28, end) infinite; }
+    .out { animation: typeout 20s steps(1, end) infinite; opacity: 0; }
+    .c2, .o2 { animation-delay: 5s; } .c3, .o3 { animation-delay: 10s; } .c4, .o4 { animation-delay: 15s; }
+    .cur { animation: blink 1s steps(1, end) infinite; }
+    .crt { animation: flicker 7s steps(1, end) infinite; }
+    @keyframes slot { 0% { opacity: 1; } 25% { opacity: 0; } }
+    @keyframes typecmd { 0% { transform: scaleX(0); } 7%, 100% { transform: scaleX(1); } }
+    @keyframes typeout { 0% { opacity: 0; } 9% { opacity: 1; } 25% { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes flicker { 0%, 100% { opacity: .06; } 41% { opacity: .11; } 42% { opacity: .06; } 77% { opacity: .1; } 78% { opacity: .06; } }
+    @media (prefers-reduced-motion: reduce) {
+      .slot, .cmd, .out, .cur, .crt { animation: none; }
+      .s1, .o1 { opacity: 1; } .c1 { transform: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0.5H4" stroke="#eff5ec"/></pattern>
+    <clipPath id="k1"><rect class="cmd c1" x="184" y="40" width="640" height="40"/></clipPath>
+    <clipPath id="k2"><rect class="cmd c2" x="184" y="40" width="640" height="40"/></clipPath>
+    <clipPath id="k3"><rect class="cmd c3" x="184" y="40" width="640" height="40"/></clipPath>
+    <clipPath id="k4"><rect class="cmd c4" x="184" y="40" width="640" height="40"/></clipPath>
+  </defs>
+  <rect width="1000" height="150" rx="16" fill="#080d12"/>
+  <rect x="1" y="1" width="998" height="148" rx="15" stroke="#c6f66b" stroke-opacity=".22"/>
+  <g font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="24">
+    <text x="36" y="68" fill="#c6f66b">rf5@lab:~$</text>
+
+    <g class="slot s1">
+      <text clip-path="url(#k1)" x="184" y="68" fill="#eff5ec">whoami</text>
+      <text class="out o1" x="36" y="112" fill="#6bded8">roger_f5 <tspan fill="#eff5ec" fill-opacity=".55">// offensive security engineer · Guatemala</tspan><tspan class="cur" fill="#c6f66b"> █</tspan></text>
+    </g>
+    <g class="slot s2">
+      <text clip-path="url(#k2)" x="184" y="68" fill="#eff5ec">./scan_titan --scope authorized</text>
+      <text class="out o2" x="36" y="112" fill="#6bded8">[+] <tspan fill="#eff5ec" fill-opacity=".8">recon → validación → evidencia → reporte</tspan><tspan class="cur" fill="#c6f66b"> █</tspan></text>
+    </g>
+    <g class="slot s3">
+      <text clip-path="url(#k3)" x="184" y="68" fill="#eff5ec">flipper --catalog --accepted</text>
+      <text class="out o3" x="36" y="112" fill="#6bded8">[+] <tspan fill="#eff5ec" fill-opacity=".8">4 apps en el catálogo oficial de Flipper Zero</tspan><tspan class="cur" fill="#c6f66b"> █</tspan></text>
+    </g>
+    <g class="slot s4">
+      <text clip-path="url(#k4)" x="184" y="68" fill="#eff5ec">cat /etc/motto</text>
+      <text class="out o4" x="36" y="112" fill="#ffb347">break assumptions. build tools. validate everything.<tspan class="cur" fill="#c6f66b"> █</tspan></text>
+    </g>
+  </g>
+  <rect class="crt" width="1000" height="150" rx="16" fill="url(#scan)" opacity=".06"/>
+</svg>
