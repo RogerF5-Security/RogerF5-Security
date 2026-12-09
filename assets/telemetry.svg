@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" fill="none" role="img" aria-labelledby="title description">
   <title id="title">Roger F5 — telemetría pública de GitHub</title>
-  <desc id="description">36 repositorios públicos, 405 contribuciones en 12 meses, 13 PRs integrados (6 en proyectos externos), 15 estrellas. Lenguajes: Python 45.7%, HTML 40.8%, C 4.1%, C++ 3.7%, JavaScript 3.5%, CSS 1.2%.</desc>
+  <desc id="description">36 repositorios públicos, 406 contribuciones en 12 meses, 13 PRs integrados (6 en proyectos externos), 15 estrellas. Lenguajes: Python 45.7%, HTML 40.8%, C 4.1%, C++ 3.7%, JavaScript 3.5%, CSS 1.2%.</desc>
   <style>
     .line { opacity: 0; animation: type .5s steps(12, end) forwards; }
     .bar { transform-box: fill-box; transform-origin: left center; transform: scaleX(0);
@@ -30,7 +30,7 @@
   <text x="120" y="39" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#eff5ec" fill-opacity=".7">rf5@lab:~$ <tspan fill="#c6f66b">./telemetry --public --verbose</tspan></text>
   <g font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="25">
     <text class="line" style="animation-delay:0.35s" x="40" y="124" fill="#eff5ec"><tspan fill="#c6f66b">[+]</tspan> repos públicos <tspan fill="#eff5ec" fill-opacity=".28">............</tspan> <tspan fill="#6bded8" font-weight="700">36</tspan></text>
-    <text class="line" style="animation-delay:0.80s" x="40" y="174" fill="#eff5ec"><tspan fill="#c6f66b">[+]</tspan> contribuciones / 12 meses <tspan fill="#eff5ec" fill-opacity=".28">..</tspan> <tspan fill="#6bded8" font-weight="700">405</tspan></text>
+    <text class="line" style="animation-delay:0.80s" x="40" y="174" fill="#eff5ec"><tspan fill="#c6f66b">[+]</tspan> contribuciones / 12 meses <tspan fill="#eff5ec" fill-opacity=".28">..</tspan> <tspan fill="#6bded8" font-weight="700">406</tspan></text>
     <text class="line" style="animation-delay:1.25s" x="40" y="224" fill="#eff5ec"><tspan fill="#c6f66b">[+]</tspan> PRs integrados <tspan fill="#eff5ec" fill-opacity=".28">............</tspan> <tspan fill="#6bded8" font-weight="700">13</tspan></text>
     <text class="line" style="animation-delay:1.70s" x="40" y="274" fill="#eff5ec"><tspan fill="#c6f66b">[+]</tspan> PRs en proyectos externos <tspan fill="#eff5ec" fill-opacity=".28">..</tspan> <tspan fill="#6bded8" font-weight="700">6</tspan></text>
     <text class="line" style="animation-delay:2.15s" x="40" y="324" fill="#eff5ec"><tspan fill="#c6f66b">[+]</tspan> estrellas <tspan fill="#eff5ec" fill-opacity=".28">.................</tspan> <tspan fill="#6bded8" font-weight="700">15</tspan></text>
@@ -56,7 +56,7 @@
   <text x="640" y="385" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#eff5ec">CSS<tspan x="950" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" fill="#eff5ec" fill-opacity=".7">1.2%</tspan></text>
   <rect x="640" y="395" width="310" height="8" rx="4" fill="#eff5ec" fill-opacity=".07"/>
   <rect class="bar" style="animation-delay:1.60s" x="640" y="395" width="6.0" height="8" rx="4" fill="#663399"/>
-  <text x="40" y="444" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#eff5ec" fill-opacity=".4">actualizado 2026-12-08 · fuente: API de GitHub (datos públicos)</text>
+  <text x="40" y="444" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#eff5ec" fill-opacity=".4">actualizado 2026-12-09 · fuente: API de GitHub (datos públicos)</text>
   <defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#eff5ec"/></pattern></defs>
   <rect class="crt" width="1000" height="470" rx="20" fill="url(#crt)" opacity=".05"/>
 </svg>
