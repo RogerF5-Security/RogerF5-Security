@@ -56,7 +56,7 @@
   <text x="640" y="385" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#eff5ec">CSS<tspan x="950" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" fill="#eff5ec" fill-opacity=".7">1.2%</tspan></text>
   <rect x="640" y="395" width="310" height="8" rx="4" fill="#eff5ec" fill-opacity=".07"/>
   <rect class="bar" style="animation-delay:1.60s" x="640" y="395" width="6.0" height="8" rx="4" fill="#663399"/>
-  <text x="40" y="444" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#eff5ec" fill-opacity=".4">actualizado 2026-12-09 · fuente: API de GitHub (datos públicos)</text>
+  <text x="40" y="444" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#eff5ec" fill-opacity=".4">actualizado 2026-12-10 · fuente: API de GitHub (datos públicos)</text>
   <defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#eff5ec"/></pattern></defs>
   <rect class="crt" width="1000" height="470" rx="20" fill="url(#crt)" opacity=".05"/>
 </svg>
